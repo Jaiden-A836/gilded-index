@@ -1,0 +1,83 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Gilded Index",
+    "slug": "gilded-index",
+    "genre": "workflow",
+    "seed": 474678582,
+    "os_target": "all",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "inventory_log",
+        "name": "Inventory Log",
+        "desc": "Local item quantity and location catalog"
+      },
+      "query": {
+        "slot": "query",
+        "id": "priority_sort",
+        "name": "Priority Sorter",
+        "desc": "Rank entries by urgency or count"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "json_store",
+        "name": "JSON Lines Store",
+        "desc": "Human-readable local file with one JSON object per line",
+        "extra": {
+          "file": "items.jsonl"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "mono",
+        "name": "Monospace",
+        "desc": "Everything in a typewriter face",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "pad": "14px",
+          "radius": "4px",
+          "weight": "500"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "forest_calm",
+        "name": "Forest Calm",
+        "desc": "Mint on deep forest green",
+        "extra": {
+          "accent": "#34D399",
+          "bg": "#052E22",
+          "danger": "#FB7185",
+          "text": "#D1FAE5"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 13,
+      "list_limit": 56,
+      "tag_max": 14,
+      "title_max": 92,
+      "tone_shift": 0
+    },
+    "description": "Gilded Index is a workflow helper built in Rust that keeps a list of Inventory Log in a JSON Lines Store file and finds them with Priority Sorter. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "561dcb2dde34ad2a35fbe909567936f7ff682cc3e9642915affc01e8fa400bd7",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "gilded_index/__init__.py",
+    "gilded_index/__main__.py",
+    "gilded_index/store.py",
+    "gilded_index/ui.py",
+    "tests/test_store.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
